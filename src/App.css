@@ -1,38 +1,93 @@
-.App {
-  text-align: center;
+/* Page background */
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* App container */
+.app {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+}
+
+/* Calculator box */
+.calculator {
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 16px;
+  width: 280px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Calculator title */
+.title {
+  text-align: center;
   color: white;
+  margin-bottom: 15px;
+  font-size: 22px;
+  letter-spacing: 1px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Display */
+.calculator input {
+  width: 100%;
+  height: 55px;
+  font-size: 22px;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  text-align: right;
+  background: #111;
+  color: #00ffcc;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Button styling */
+button {
+  height: 55px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #2d2d44;
+  color: white;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background: #3e3e66;
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Special operator buttons */
+button:nth-child(4n) {
+  background: #ff8c00;
+}
+
+button:nth-child(4n):hover {
+  background: #ffa733;
+}
+
+/* Last button (=) */
+button:last-child {
+  background: #00c853;
+}
+
+button:last-child:hover {
+  background: #1be36b;
 }
